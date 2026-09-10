@@ -32,9 +32,8 @@ Return an array containing the results of all the queries.
 
 ▼ Expand to see the example video.
 
-```text
+\
 queries                     results
 [0, 2] alloc 2      (allocated!) 8
 [0, 1] alloc 1
 
-```
